@@ -17,7 +17,7 @@ Persönliche Website auf Deutsch, Bulgarisch und Englisch. Die Seite läuft als 
 
 ## Vor der Veröffentlichung
 
-Die Inhalte in Ich-Form sind ein Entwurf. Berufliche Stationen, persönliche Details und die genaue Ausschussbezeichnung können ergänzt werden. Prüfe je nach Nutzung die Angaben zu Impressum und Datenschutz.
+Die Inhalte in Ich-Form sind ein Entwurf. Die genaue Ausschussbezeichnung kann ergänzt werden. Prüfe je nach Nutzung die Angaben zu Impressum und Datenschutz.
 
 `node src/build.mjs --dist` erstellt eine Kopie der Website in `dist/`. Nur diesen Ordner auf den Webserver übertragen. Die Startseite ist deutsch. Die beiden anderen Fassungen sind unter `bg.html` und `en.html` erreichbar. Jedes Kapitel besitzt eine feste Sprungmarke, etwa `bg.html#donau`.
 
