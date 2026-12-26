@@ -1,6 +1,6 @@
-# Bulgarische Kyrilliza in Manrope und Cormorant Garamond
+# Bulgarische Kyrilliza in Fira Sans und Cormorant Garamond
 
-Die Seite verwendet die variable Schrift **Manrope 4.505** von Mikhail Sharanda (aufrecht, Gewicht 200 bis 800). Für Überschriften kommt **Cormorant Garamond 4.001** von Christian Thalmann hinzu (aufrecht und kursiv, Gewicht 300 bis 700). Alle drei Dateien enthalten lateinische und kyrillische Zeichen. Sie werden von der eigenen Website geladen. Es werden keine Schriftanfragen an Google geschickt.
+Die Seite verwendet **Fira Sans 4.301** in Regular (400), Medium (500) und SemiBold (600). Für Überschriften kommt **Cormorant Garamond 4.001** von Christian Thalmann hinzu (aufrecht und kursiv, Gewicht 300 bis 700). Alle fünf Dateien enthalten lateinische und kyrillische Zeichen. Sie werden von der eigenen Website geladen. Es werden keine Schriftanfragen an Google geschickt.
 
 ## Warum die Sprachangabe wichtig ist
 
@@ -12,9 +12,9 @@ Jede Datei enthält in der GSUB-Tabelle für `cyrl` und `BGR ` die Funktion `loc
 
 HarfBuzz 15.0.0 hat für alle 30 Buchstaben des bulgarischen Alphabets in Groß- und Kleinschreibung sowie für ѝ und Ѝ Glyphen gefunden. Bei identischem Text wählt HarfBuzz für Bulgarisch und Russisch je nach Schrift unterschiedliche Glyphen. Hier stehen die Zeichen mit abweichenden Glyphen im Vergleich der beiden Sprachen.
 
-**Manrope**
+**Fira Sans (alle drei Schnitte)**
 
-> Д Ж К Л в г д ж з и й к л н п т ц ч ш щ ь ю ѝ
+> Д Л Ф в г д ж и й к л п т ц ш щ ю ѝ
 
 **Cormorant Garamond**
 
@@ -32,7 +32,9 @@ from fontTools.ttLib import TTFont
 import uharfbuzz as hb
 
 expected = {
-    "manrope.woff2": "ДЖКЛвгджзийклнптцчшщьюѝ",
+    "fira-sans-regular.woff2": "ДЛФвгджийклптцшщюѝ",
+    "fira-sans-medium.woff2": "ДЛФвгджийклптцшщюѝ",
+    "fira-sans-semibold.woff2": "ДЛФвгджийклптцшщюѝ",
     "cormorant.woff2": "ДИЙЛФвгджзийклмнпртфцчшщъьюѝЍ",
     "cormorant-italic.woff2": "ДИЙЛФвджзкюЍ",
 }
@@ -61,10 +63,10 @@ for path, variants in expected.items():
 
 ## Herkunft und Lizenz
 
-**Manrope**
+**Fira Sans**
 
-- [Originaldatei bei Google Fonts](https://github.com/google/fonts/blob/main/ofl/manrope/Manrope%5Bwght%5D.ttf), [Metadaten](https://github.com/google/fonts/blob/main/ofl/manrope/METADATA.pb) und [Quellprojekt](https://github.com/googlefonts/manrope/tree/6f81ebecdf65e4463b798cc07b16a4f8d5216917)
-- SHA-256 der TTF-Datei `3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6`
+- [Originale WOFF2-Dateien von bBox Type](https://github.com/bBoxType/FiraSans/tree/f54eeb3124c63fe9b5bcd36d09d1cd46788cd15e/Fira_Sans_4_3/Fonts/Fira_Sans_WEB_4301/Normal/Roman)
+- Version 4.301 enthält die bulgarischen Formen. Bei Version 4.203 aus Google Fonts ergab derselbe Vergleich keine abweichenden Glyphen.
 - [SIL Open Font License 1.1](OFL.txt)
 
 
@@ -75,4 +77,4 @@ for path, variants in expected.items():
 - SHA-256 der kursiven TTF-Datei `0f48ea6abb2084537854f7174c470991a463b13036309e3b50a81511611c530d`
 - [SIL Open Font License 1.1](OFL-Cormorant.txt)
 
-Alle drei Schriften wurden mit FontTools ins WOFF2-Format konvertiert. Alle Zeichensätze bleiben erhalten.
+Die beiden Cormorant-Dateien wurden mit FontTools ins WOFF2-Format konvertiert. Alle Zeichensätze bleiben erhalten.
